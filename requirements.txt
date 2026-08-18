@@ -1,0 +1,7 @@
+markitdown[all]
+pandas
+numpy
+matplotlib
+pymupdf
+openpyxl
+jupyter
